@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/react-portfolio/static/css/main.df6a7eab.css",
+    "main.js": "/react-portfolio/static/js/main.7ddf69c7.js",
+    "static/js/111.944ce873.chunk.js": "/react-portfolio/static/js/111.944ce873.chunk.js",
+    "static/media/chef-AI.png": "/react-portfolio/static/media/chef-AI.c8cb68792f58929fa93d.png",
+    "static/media/photo3.jpg": "/react-portfolio/static/media/photo3.9a32dfac129b20149889.jpg",
+    "static/media/mansion.png": "/react-portfolio/static/media/mansion.073b3b466d5ed4f77fbb.png",
+    "static/media/profile.png": "/react-portfolio/static/media/profile.3040a9cd4ee66de35ad1.png",
+    "static/media/wordle.png": "/react-portfolio/static/media/wordle.d7f57d5e2422d47d66e3.png",
+    "static/media/bill.png": "/react-portfolio/static/media/bill.7aad8fb351982206508b.png",
+    "static/media/photo1.png": "/react-portfolio/static/media/photo1.1e36dafeb0b7668edb9f.png",
+    "index.html": "/react-portfolio/index.html",
+    "main.df6a7eab.css.map": "/react-portfolio/static/css/main.df6a7eab.css.map",
+    "main.7ddf69c7.js.map": "/react-portfolio/static/js/main.7ddf69c7.js.map",
+    "111.944ce873.chunk.js.map": "/react-portfolio/static/js/111.944ce873.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df6a7eab.css",
+    "static/js/main.7ddf69c7.js"
+  ]
+}
